@@ -1,0 +1,46 @@
+.gitignore
+
+# Simulation artifacts
+sim/work/
+sim/*.log
+sim/*.vcd
+sim/*.wdb
+sim/transcript
+sim/*.vstf
+
+# ModelSim backup files
+*.bak
+*.sav
+*.dbs
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Generated files
+*.o
+*.a
+*.so
+*.vpi
+*.o
+work/
+_xmsgs/
+xsim.dir/
+
+# OS files
+.DS_Store
+Thumbs.db
+.~lock.*
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# Build artifacts
+build/
+dist/
+*.exe
